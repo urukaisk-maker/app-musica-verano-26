@@ -1,0 +1,24 @@
+{
+  "name": "app-musica-verano-26",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Verano 26 — máquina de música de verano impulsada por APIs gratuitas sin claves",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.3",
+    "vite": "^6.0.11"
+  }
+}
